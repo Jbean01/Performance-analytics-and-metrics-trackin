@@ -284,7 +284,6 @@
     (ok true)
   )
 )
-
 ;; Toggle metric active status
 (define-public (toggle-metric-status (metric-name (string-ascii 64)))
   (let (
