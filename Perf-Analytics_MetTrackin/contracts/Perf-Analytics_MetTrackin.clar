@@ -248,7 +248,6 @@
     (ok results)
   )
 )
-
 ;; Helper for batch recording
 (define-private (record-single-metric 
   (metric-data { name: (string-ascii 64), value: uint, category: (string-ascii 32), metadata: (string-ascii 256) }))
