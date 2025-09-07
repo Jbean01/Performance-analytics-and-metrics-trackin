@@ -339,7 +339,6 @@
     )
   )
 )
-
 ;; Calculate performance score based on activity
 (define-private (calculate-performance-score (user principal) (total-metrics uint))
   (let (
