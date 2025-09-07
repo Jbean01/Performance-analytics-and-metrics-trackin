@@ -107,7 +107,6 @@
     (var-get current-timestamp)
   )
 )
-
 ;; Get next metric ID
 (define-private (get-next-metric-id)
   (begin
