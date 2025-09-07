@@ -319,7 +319,6 @@
 )
 
 ;; Private helper functions
-
 ;; Update user profile statistics
 (define-private (update-user-profile (user principal) (timestamp uint))
   (let (
