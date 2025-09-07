@@ -271,7 +271,6 @@
     (ok true)
   )
 )
-
 ;; Revoke authorization
 (define-public (revoke-recorder (user principal))
   (let (
