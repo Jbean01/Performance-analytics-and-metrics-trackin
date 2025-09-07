@@ -239,7 +239,6 @@
     (ok metric-id)
   )
 )
-
 ;; Batch record multiple metrics
 (define-public (record-metrics-batch 
   (metrics-data (list 10 { name: (string-ascii 64), value: uint, category: (string-ascii 32), metadata: (string-ascii 256) })))
