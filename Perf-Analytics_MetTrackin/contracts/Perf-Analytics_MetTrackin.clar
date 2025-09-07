@@ -258,7 +258,6 @@
     (get metadata metric-data)
   )
 )
-
 ;; Authorize a user to record metrics
 (define-public (authorize-recorder (user principal))
   (let (
