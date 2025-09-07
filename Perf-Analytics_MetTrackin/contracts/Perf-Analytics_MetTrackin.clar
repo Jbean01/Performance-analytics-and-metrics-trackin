@@ -174,7 +174,6 @@
     (ok metric-name)
   )
 )
-
 ;; Record a new metric value
 (define-public (record-metric 
   (metric-name (string-ascii 64))
